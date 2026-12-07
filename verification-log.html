@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verification Log</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <!-- Same navigation as your other pages, so the site stays consistent. -->
+    <a href="index.html">Home</a>
+  </nav>
+
+  <main>
+    <h1>Verification Log</h1>
+    <p>Name: Ian Monger<br>
+       Site 1: <a href="https://itmonger98.github.io/css-game.github.io/">https://itmonger98.github.io/css-game.github.io/</a><br>
+       Site 2: <a href="https://itm-css-game.neocities.org/">https://itm-css-game.neocities.org/</a></p>
+
+    <h2>How I built this</h2>
+    <p>
+      I started by scouring the internet for game ideas and initially landed on a memory game, but ultimately landed on trivia. From there, I set the usual standards: WCAG AA, make the website keyboard accessible, and use semantic HTML only.<br>
+      Afterwards, it was relatively simple, I asked for a generic trivia site and specified that I wanted it to be based on video games. Each page only featured 3 questions so I made the number of questions scale with difficulty.
+    </p>
+
+    <h2>What the checks found</h2>
+    <table>
+      <caption>Problems I found when I checked this site, and what I did about them</caption>
+      <thead>
+        <tr>
+          <th scope="col">What was wrong</th>
+          <th scope="col">How I found it</th>
+          <th scope="col">What I changed, and why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Hover animations made text blurry.</td>
+          <td>Found by hovering over any answer.</td>
+          <td>Switched to an outline-based styling.</td>
+        </tr>
+
+        <tr>
+          <td>Icons (next to answer) were not centered.</td>
+          <td>Found by browsing the website.</td>
+          <td>Asked the assistant to make sure inner circles were centered.</td>
+        </tr>
+
+        <tr>
+          <td>Question sections were not centered.</td>
+          <td>Found by browsing the website.</td>
+          <td>Asked the assistant to make sure each page was centered properly.</td>
+        </tr>
+
+        <tr>
+          <td>No padding existed between questions.</td>
+          <td>Found by browsing the website.</td>
+          <td>Used inspect element to determine which element needed padding, adjusted myself manually.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Evidence</h2>
+    <!-- One figure per screenshot, including checks that came back clean.
+         Real alt text, not "screenshot". -->
+    <figure>
+      <img src="images/w3c-index.png"
+           alt="W3C validator showing zero errors for my index.html page">
+      <figcaption>Validator result for index.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/w3c-how-to-play.png"
+           alt="W3C validator showing zero errors for my how-to-play.html page">
+      <figcaption>Validator result for how-to-play.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/w3c-level-1.png"
+           alt="W3C validator showing zero errors for my level-1.html page">
+      <figcaption>Validator result for level-1.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/w3c-level-2.png"
+           alt="W3C validator showing zero errors for my level-2.html page">
+      <figcaption>Validator result for level-2.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/w3c-how-to-play.png"
+           alt="W3C validator showing zero errors for my level-3.html page">
+      <figcaption>Validator result for level-3.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/wave-index.png"
+           alt="wAVE Evaluation Tool showing zero errors for my index.html page">
+      <figcaption>Validator result for index.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/wave-how-to-play.png"
+           alt="wAVE Evaluation Tool showing zero errors for my how-to-play.html page">
+      <figcaption>Validator result for how-to-play.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/wave-level-1.png"
+           alt="wAVE Evaluation Tool showing zero errors for my level-1.html page">
+      <figcaption>Validator result for level-1.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/wave-level-2.png"
+           alt="wAVE Evaluation Tool showing zero errors for my level-2.html page">
+      <figcaption>Validator result for level-2.html</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/wave-level-3.png"
+           alt="wAVE Evaluation Tool showing zero errors for my level-3.html page">
+      <figcaption>Validator result for level-3.html</figcaption>
+    </figure>
+  </main>
+
+</body>
+</html>
